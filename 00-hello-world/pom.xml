@@ -26,7 +26,7 @@
     <!-- Reproducible jar: fixed entry timestamps. -->
     <project.build.outputTimestamp>2026-01-01T00:00:00Z</project.build.outputTimestamp>
     <main.class>io.github.dialecticplayground.hello.DpHello</main.class>
-    <junit.version>5.14.4</junit.version>
+    <junit.version>5.14.5</junit.version>
     <!-- 1.37.0 fails inside Spotless 3.10.4 (InvocationTargetException on every file). -->
     <google-java-format.version>1.36.1</google-java-format.version>
   </properties>
@@ -73,7 +73,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-surefire-plugin</artifactId>
-          <version>3.6.0</version>
+          <version>3.6.1</version>
         </plugin>
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
@@ -98,12 +98,12 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-enforcer-plugin</artifactId>
-          <version>3.6.3</version>
+          <version>3.7.0</version>
         </plugin>
         <plugin>
           <groupId>com.diffplug.spotless</groupId>
           <artifactId>spotless-maven-plugin</artifactId>
-          <version>3.10.4</version>
+          <version>3.12.0</version>
         </plugin>
       </plugins>
     </pluginManagement>
